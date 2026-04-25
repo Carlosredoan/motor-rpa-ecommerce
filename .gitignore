@@ -1,0 +1,12 @@
+# Ignorar ambiente virtual
+venv/
+env/
+
+# Ignorar planilhas e imagens geradas pelo robô
+*.xlsx
+*.csv
+visao_do_robo.png
+
+# Ignorar ficheiros temporários do Python
+__pycache__/
+*.pyc
